@@ -19,7 +19,7 @@ fn main() {
       return;
    }
    let num1: f64 = match tokens [0].parse() { // Parsing the first number into floating
-    // tokens [0] means that we are accesing the first number
+    // Tokens [0] means that we are accesing the first number
     Ok(n) => n,
     Err(_) => {
         println!("Invalid first number.");
